@@ -43,38 +43,39 @@ input, select, textarea {
 
 /* ─── CSS VARIABLES ──────────────────────────────────────────────────────────── */
 :root {
-  --gold:    #C0A060;
-  --gold-l:  #D4B870;
-  --gold-d:  #9A7A3A;
-  --radius:  12px;
+  /* تحويل الـ Variables لتعبر عن الأزرق الكهربائي المستقبلي */
+  --gold:      #007BFF; /* هنا الـ gold أصبح يمثل اللون الأزرق الكهربائي الرئيسي */
+  --gold-l:    #00F5FF; /* التيركوز النيون للـ Hover والبادجات مثل NEW */
+  --gold-d:    #0056B3; /* أزرق داكن للحالة العادية أو الـ Active */
+  --radius:    12px;
   --radius-lg: 18px;
-  --shadow:  0 4px 24px rgba(0, 0, 0, 0.18);
-  --shadow-lg: 0 16px 56px rgba(0, 0, 0, 0.42);
+  --shadow:    0 4px 24px rgba(0, 123, 255, 0.15); /* ظل مشبع بلمحة زرقاء خفيفة */
+  --shadow-lg: 0 16px 56px rgba(0, 0, 0, 0.6);
   --transition: 0.28s ease;
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body:    'DM Sans', system-ui, sans-serif;
 }
 
-/* Dark theme (default) */
+/* Dark theme - التطور الكهربائي */
 body[data-theme="dark"] {
-  --bg:       #08080F;
-  --bg-2:     #0C0C16;
-  --surface:  #10101C;
-  --surface-2:#18182A;
-  --border:   #222236;
-  --text:     #EDE8E0;
-  --text-muted: #7070A0;
+  --bg:        #060B19; /* أزرق ليلى داكن جداً يكاد يقترب من الأسود */
+  --bg-2:      #0B132B; /* درجة أزرق أعمق للخلفيات الثانوية */
+  --surface:   #111C3A; /* كروت مشبعة بالأزرق الداكن تعطي طابع تكنولوجي */
+  --surface-2: #1C2A54; /* القوائم والـ Dropdowns */
+  --border:    #25376B; /* حدود زرقاء مضيئة بشكل هادئ Cyberpunk Border */
+  --text:      #FFFFFF; /* أبيض ناصع ليتحقق أعلى تباين مع الأزرق */
+  --text-muted:#6C7DA7; /* أزرق رمادي للنصوص الثانوية والـ Breadcrumbs */
 }
 
-/* Light theme */
+/* Light theme - متناسق مع الهوية الكهربائية العصرية */
 body[data-theme="light"] {
-  --bg:       #F8F5F0;
-  --bg-2:     #EDE9E0;
-  --surface:  #FFFFFF;
-  --surface-2:#F0ECE6;
-  --border:   #DDD8CE;
-  --text:     #1A1510;
-  --text-muted: #6A6050;
+  --bg:        #EBF1FA;
+  --bg-2:      #D7E4F5;
+  --surface:   #FFFFFF;
+  --surface-2: #C5D8F1;
+  --border:    #B0CBEF;
+  --text:      #0A1128;
+  --text-muted:#4A5E80;
 }
 
 /* ─── SCROLLBAR ──────────────────────────────────────────────────────────────── */
